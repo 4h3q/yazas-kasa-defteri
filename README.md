@@ -1,0 +1,1 @@
+# yazas-kasa-defteri
